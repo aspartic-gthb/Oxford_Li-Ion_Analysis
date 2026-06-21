@@ -1,0 +1,13 @@
+# Large raw MATLAB dataset (exceeds GitHub's 100MB file limit)
+*.mat
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
